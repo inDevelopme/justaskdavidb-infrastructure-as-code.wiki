@@ -1,5 +1,3 @@
-# Prereqs & Concepts
-
 ## IaC & CloudFormation  
 
 Infrastructure-as-Code (IaC) is about defining your cloud setup (networks, servers, load balancers, permissions…) via code or configuration — instead of clicking around manually.  
